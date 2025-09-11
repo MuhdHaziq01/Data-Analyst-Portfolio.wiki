@@ -30,5 +30,5 @@ Malaysian Certificate of Education (SPM), SMK Sultan Abdul Aziz (2018)
 * 1A, 2A-, 3B+, 1B, 1C+, 1D
 
 ## Contact
-* [LinkedIn](https://www.youtube.com/)
+* [LinkedIn](https://www.linkedin.com/in/muhd-haziq-200217312/)
 * Email: haziq.mus@yahoo.com
