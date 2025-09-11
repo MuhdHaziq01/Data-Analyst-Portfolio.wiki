@@ -21,13 +21,10 @@ In this section, I will list data analytics projects and briefly describing the 
 
 ## Education 🎓
 B.Sc. (Hons) Mathematics, Universiti Sains Malaysia (USM), Pulau Pinang (2021-2025)
-* CGPA: 3.35 | Dean’s List (Sem 1, 2, 5)
 
 Foundation in Physical Science, Kolej Matrikulasi Perak (2019-2021)
-* CGPA: 4.00 | MUET Band 3
 
 Malaysian Certificate of Education (SPM), SMK Sultan Abdul Aziz (2018)
-* 1A, 2A-, 3B+, 1B, 1C+, 1D
 
 ## Contact
 * [LinkedIn](https://www.linkedin.com/in/muhd-haziq-200217312/)
