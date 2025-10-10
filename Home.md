@@ -19,6 +19,23 @@ Hi, I'm Haziq! I am a fresh graduate from Universiti Sains Malaysia (USM) with a
 ## Portfolio Projects
 In this section, I will list data analytics projects and briefly describing the technology stack used to solve case studies.
 
+## Python Projects
+### **Storm Type Classification Using Naive Bayes Model**
+* **Data Source:** https://data.world/asimmonz/atlantic-named-storms-1950-2022
+* **Code:** [Data-World.py](https://github.com/user-attachments/files/22792758/Data-World.py)
+* **Goal:** To develop a predictive model that accurately classifies storm types based on historical meteorological data.
+* **Description:** This project aims to predict the type of storm (Tropical Storm / Hurricane Storm) using historical weather data by Aaron Simmons. I used information such as pattern strength, weather pattern, wind speed, pressure and storm strength to train a machine learning model that can classify storms accurately. The process involved cleaning and preparing the data, exploring patterns through visualizations, encoding categorical features and finally training a Naive Bayes classifier.
+* **Skills:** Data cleaning and preprocessing, EDA, Encoding, Naive Bayes model development, model evaluation, data interpretation.
+* **Libraries:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
+* **Results:** 
+1. The Naive Bayes model achieved an accuracy of 97.4%, which shows it performed really well in predicting storm types.
+2. Both precision and recall were above 0.94 which shows that the model was effectively identified each storm category with minimal classification.
+3. The confusion matrix showed a balanced and accurate classification outcome across all storm categories.
+4. Based on findings, the features such as 'Max Wind Speed' and 'Min Pressure' show the strong correlation in determining the storm category.
+
+
+
+
 ## Education 🎓
 B.Sc. (Hons) Mathematics, Universiti Sains Malaysia (USM), Pulau Pinang (2021-2025)
 
