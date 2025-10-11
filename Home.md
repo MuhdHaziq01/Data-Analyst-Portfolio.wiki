@@ -33,6 +33,25 @@ In this section, I will list data analytics projects and briefly describing the 
 3. The confusion matrix showed a balanced and accurate classification outcome across all storm categories.
 4. Based on findings, the features such as 'Max Wind Speed' and 'Min Pressure' show the strong correlation in determining the storm category.
 
+### **Expense Tracker**
+
+
+* **Code:** 
+[Expense_Tracker.py](https://github.com/user-attachments/files/22865221/Expense_Tracker.py)
+[Expense.py](https://github.com/user-attachments/files/22865223/Expense.py)
+
+* **Goal:** The goal of this project it to create a Python app that lets user track and categorize monthly expenses and help to budget their daily expense.
+
+* **Description:** The Expense Tracker is a Python program that helps user to record and manage their daily spending. It lets user to enter an expense name, amount and category, then saves everything to a CSV file. Then, it shows a summary of the total expenses, spending by category, remaining budget and how much does the user can spend per day for the rest of the month. This help user to keep track of their money and stay within their budget.
+
+* **Skills:** Programming logic and control flow, Object-Oriented Programming (OOP), data handling and summarization, problem solving and user interaction.
+
+* **Output Example:** 
+<img width="691" height="262" alt="expense_1" src="https://github.com/user-attachments/assets/06c9e0c8-788e-42b4-af8f-e34bf4d2b8d3" />
+
+<img width="363" height="196" alt="expense" src="https://github.com/user-attachments/assets/2fc9e947-096e-4710-8914-e3055c5bb1b8" />
+
+
 
 
 
