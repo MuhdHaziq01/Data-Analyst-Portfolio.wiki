@@ -35,7 +35,6 @@ In this section, I will list data analytics projects and briefly describing the 
 
 ### **Expense Tracker**
 
-
 * **Code:** 
 [Expense_Tracker.py](https://github.com/user-attachments/files/22865221/Expense_Tracker.py)
 [Expense.py](https://github.com/user-attachments/files/22865223/Expense.py)
@@ -51,8 +50,24 @@ In this section, I will list data analytics projects and briefly describing the 
 
 <img width="363" height="196" alt="expense" src="https://github.com/user-attachments/assets/2fc9e947-096e-4710-8914-e3055c5bb1b8" />
 
+## Tableau Projects
+### **Regional Sales and Profit Report**
+* **Data Source:** [Sample-Superstore.xls](https://github.com/user-attachments/files/22876646/Sample-Superstore.xls)
 
+* **File:** [Sales & Profitability Dashboard](https://public.tableau.com/views/Superstore_17603313271150/SalesProfitabilityDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
+* **Goal:** To solve the business problems by turning raw data into clear insights that help understand business performance and trends, such as identifying the best-performing products across regions and understanding trends in sales and profitability of a Superstore dataset.
+
+* **Description:** The Superstore dataset contains sales data for a fictional retail store across the United States. It includes information such as sales transactions, product categories, customer demographics, and geographic regions. I created an interactive Tableau dashboard using the Sample Superstore dataset to explore how sales and profit vary across regions, product categories, and customer segments.
+
+* **What I did:**
+1. Built filters to easily explore data by region, category, and date.
+2. Compared sales and profit to spot high and low performing products.
+3. Used maps to visualize which states contribute most to revenue.
+4. Created KPIs showing total Sales, Profit and Quantity.
+5. Added trend lines to show how sales change over time.
+
+* **Tools:** Tableau, Microsoft Excel
 
 
 ## Education 🎓
