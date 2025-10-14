@@ -54,7 +54,7 @@ In this section, I will list data analytics projects and briefly describing the 
 ### **Regional Sales and Profit Report**
 * **Data Source:** [Sample-Superstore.xls](https://github.com/user-attachments/files/22876646/Sample-Superstore.xls)
 
-* **File:** [Sales & Profitability Dashboard](https://public.tableau.com/views/Superstore_17603313271150/SalesProfitabilityDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+* **File:** [Superstore Dashboard](https://public.tableau.com/views/Superstore_17603313271150/SalesProfitabilityDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 * **Goal:** To solve the business problems by turning raw data into clear insights that help understand business performance and trends, such as identifying the best-performing products across regions and understanding trends in sales and profitability of a Superstore dataset.
 
@@ -72,10 +72,9 @@ In this section, I will list data analytics projects and briefly describing the 
 ### **Adidas US Sales**
 * **Data Source:** [Adidas US Sales Datasets.xlsx](https://github.com/user-attachments/files/22895975/Adidas.US.Sales.Datasets.xlsx)
 
-* **File:** [Adidas US Sales Dashboard Year 2020 & 2021]
-(https://public.tableau.com/views/AdidasUSSalesDashboard20202021/AdidasUSSalesYear2020and2021?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+* **File:** [Adidas US Sales Dashboard 2020 & 2021](https://public.tableau.com/views/AdidasUSSalesDashboard20202021/AdidasUSSalesYear2020and2021?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-* **Goal:** To identify the business problem faced by Adidas US in year 2020 and 2021 by examining sales trends, determining the most successful product, and developing strategies to enhance future sales.  
+* **Goal:** To identify the business problem faced by Adidas US during 2020 and 2021 by examining sales trends and methods among various retailers and regions, determining the most successful product, and developing strategies to enhance future sales.  
 
 
 * **Description:** The Adidas US Sales dataset in year 2020 and 2021 contains 
