@@ -69,6 +69,20 @@ In this section, I will list data analytics projects and briefly describing the 
 
 * **Tools:** Tableau, Microsoft Excel
 
+### **Adidas US Sales**
+* **Data Source:** [Adidas US Sales Datasets.xlsx](https://github.com/user-attachments/files/22895975/Adidas.US.Sales.Datasets.xlsx)
+
+* **File:** [Adidas US Sales Dashboard Year 2020 & 2021]
+(https://public.tableau.com/views/AdidasUSSalesDashboard20202021/AdidasUSSalesYear2020and2021?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+* **Goal:** To identify the business problem faced by Adidas US in year 2020 and 2021 by examining sales trends, determining the most successful product, and developing strategies to enhance future sales.  
+
+
+* **Description:** The Adidas US Sales dataset in year 2020 and 2021 contains 
+
+* **What I did:**
+
+* **Tools:** Tableau, Microsoft Excel
 
 ## Education 🎓
 B.Sc. (Hons) Mathematics, Universiti Sains Malaysia (USM), Pulau Pinang (2021-2025)
