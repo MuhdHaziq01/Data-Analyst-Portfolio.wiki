@@ -69,6 +69,8 @@ In this section, I will list data analytics projects and briefly describing the 
 
 * **Tools:** Tableau, Microsoft Excel
 
+* **Skills Applied:** Data visualization, dashboard design, business analysis, data cleaning 
+
 ### **Adidas US Sales**
 * **Data Source:** [Adidas US Sales Datasets.xlsx](https://github.com/user-attachments/files/22895975/Adidas.US.Sales.Datasets.xlsx)
 
@@ -76,12 +78,18 @@ In this section, I will list data analytics projects and briefly describing the 
 
 * **Goal:** To identify the business problem faced by Adidas US during 2020 and 2021 by examining sales trends and methods among various retailers and regions, determining the most successful product, and developing strategies to enhance future sales.  
 
-
-* **Description:** The Adidas US Sales dataset in year 2020 and 2021 contains 
+* **Description:** 
+I built an interactive dashboard in Tableau using Adidas US Sales data from 2020-2021 obtained from Kaggle. The dashboard gives a clear overview of how Adidas' sales and profits changed over time, which retailer performed best, and which regions brought in the most revenue. This analysis is useful to spot business problems by identifying business trends and opportunities.
 
 * **What I did:**
+1. Designed KPIs showing total sales, profit and units sold.
+2. Built charts and maps to compare performance by region and retailer.
+3. Compared year over year performance (2020 vs. 2021).
+4. Added filters and trend lines for a more interactive experience.
 
 * **Tools:** Tableau, Microsoft Excel
+
+* **Skills Applied:** Data visualization, dashboard design, business analysis, data cleaning 
 
 ## Education 🎓
 B.Sc. (Hons) Mathematics, Universiti Sains Malaysia (USM), Pulau Pinang (2021-2025)
